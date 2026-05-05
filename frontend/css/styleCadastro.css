@@ -1,0 +1,22 @@
+label,#resposta{
+    font-size: 1.25rem;
+    color: white;
+    font-weight: bold;
+}
+
+input,button{
+    background-color: rgb(0, 0, 0);
+    color: rgb(21, 104, 0);
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+::placeholder{
+    font-size: 14px;
+    color: green;
+    text-align: center;
+}
